@@ -11,7 +11,7 @@ No market data. No API keys. No broker connection. It cannot recommend a trade
 and has nothing to sell. It can only ever tell you your number is weaker than you
 think, or that you can't tell yet. Those are the only two honest answers available.
 
-https://github.com/USER/backtest-reality-check/assets/demo.mp4
+**▶ [60-second demo](https://github.com/maximdakulinin-boop/backtest-reality-check/raw/main/demo.mp4)** — the simulation, the maths, and the tool failing on my own dead bot.
 
 ---
 
